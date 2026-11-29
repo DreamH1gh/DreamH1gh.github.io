@@ -17,6 +17,7 @@ If you are interested in any aspect of my research, I would be delighted to disc
 
 Recent News
 ======
++ &#127942; <span style='color:#97600a; background-color:#fdf3e0; padding:1px 8px; border-radius:10px; font-size:0.85em'>**Award**</span> &middot; **2026.11** &middot; <span title='A Tencent-supported doctoral scholarship recognizing research excellence and innovation, established and administered by the China Education Development Foundation.' style='cursor:help'><strong>SLAI Innovation Breakthrough Zhenyi Scholarship</strong></span> (one of only **three recipients institute-wide**).
 + 🎉 <span style='color:#1e7e34; background-color:#e8f5ec; padding:1px 8px; border-radius:10px; font-size:0.85em'>**Paper**</span> · **2026.11** · [SkillStrata](#paper-skillstrata) was accepted to **KDD 2027**.
 + 🎉 <span style="color:#1e7e34; background-color:#e8f5ec; padding:1px 8px; border-radius:10px; font-size:0.85em">**Paper**</span> · **2026.08** · Survey on Fake Review Detection accepted by **[Information Fusion (IF 17.4)](#paper-infofus2026)**.
 + 🎉 <span style="color:#1e7e34; background-color:#e8f5ec; padding:1px 8px; border-radius:10px; font-size:0.85em">**Paper**</span> · **2026.07** · Survey on Semantic Role Labeling published in **[Artificial Intelligence Review (AIR, IF 18.8)](#paper-air2026)**.
@@ -26,7 +27,7 @@ Recent News
 
 Education
 ======
-+ 2025.09 - ongoing, Ph.D. Student in LIMA, [Shenzhen Loop Area Institute](https://www.slai.edu.cn/). Advised by Dr. [Min Zhang](https://zhangmin-nlp-ai.github.io/).
++ 2025.09 - ongoing, Ph.D. Student in LIMA, [Shenzhen Loop Area Institute](https://www.slai.edu.cn/) (a national AI institute). Advised by Dr. [Min Zhang](https://zhangmin-nlp-ai.github.io/).
 + 2025.03 - ongoing, Ph.D. Student in Computer Science, [Harbin Institute of Technology (Shenzhen)](https://www.hitsz.edu.cn/index.html). Co-advised by Dr. [Meishan Zhang](https://zhangmeishan.github.io/) and Dr. [Min Zhang](https://zhangmin-nlp-ai.github.io/).
 + 2021.09 - 2024.03, M.Eng. in Computer Science, [Tianjin University](https://www.tju.edu.cn/english/index.htm). Co-advised by Dr. [Yueheng Sun](https://yhstju.github.io/Yueheng_Sun/) and Dr. [Meishan Zhang](https://zhangmeishan.github.io/).
 + 2017.09 - 2021.06, B.Eng. in Intelligence Science and Technology, [Central South University](https://en.csu.edu.cn/).
@@ -148,6 +149,7 @@ Service
 
 Awards
 ======
++ 2026, <span title='A Tencent-supported doctoral scholarship recognizing research excellence and innovation, established and administered by the China Education Development Foundation.' style='cursor:help'>SLAI Innovation Breakthrough Zhenyi Scholarship</span> (**<font color=dark red>one of only three recipients institute-wide</font>**).
 + 2026, ACMMM AVI Challenge (Track 1) **<font color=dark red>No.2 Place</font>**.
 + 2026, CCF-SLAI Tencent Project Up Doctoral Forum **<font color=dark red>Best Research Honor</font>**.
 + 2021, Extraordinary Academic Scholarship of TJU.
