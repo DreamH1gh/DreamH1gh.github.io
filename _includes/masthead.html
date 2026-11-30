@@ -18,6 +18,13 @@
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      <div style="text-align:right; margin-top:0.35em; font-size:0.85em">
+        {% if page.lang == 'zh-CN' %}
+        <a href="{{ base_path }}/" lang="en" hreflang="en" aria-label="Switch to English" title="Switch to English"><span aria-hidden="true">&#127760;</span> English</a>
+        {% else %}
+        <a href="{{ base_path }}/zh/" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文" title="切换到中文版"><span aria-hidden="true">&#127760;</span> 中文</a>
+        {% endif %}
+      </div>
     </div>
   </div>
 </div>
