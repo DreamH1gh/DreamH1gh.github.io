@@ -25,15 +25,15 @@ lang: zh-CN
 教育经历
 ======
 + 2025.09 — 至今，[深圳河套学院](https://www.slai.edu.cn/)（国家人工智能学院），LIMA 博士研究生。导师：[张民](https://zhangmin-nlp-ai.github.io/)。
-+ 2025.03 — 至今，[哈尔滨工业大学（深圳）](https://www.hitsz.edu.cn/index.html)，计算机科学博士研究生。导师：[张美山](https://zhangmeishan.github.io/)、[张民](https://zhangmin-nlp-ai.github.io/)。
-+ 2021.09 — 2024.03，[天津大学](https://www.tju.edu.cn/english/index.htm)，计算机科学硕士。导师：[孙跃衡](https://yhstju.github.io/Yueheng_Sun/)、[张美山](https://zhangmeishan.github.io/)。
++ 2025.03 — 至今，[哈尔滨工业大学（深圳）](https://www.hitsz.edu.cn/index.html)，计算机科学博士研究生。导师：[张梅山](https://zhangmeishan.github.io/)、[张民](https://zhangmin-nlp-ai.github.io/)。
++ 2021.09 — 2024.03，[天津大学](https://www.tju.edu.cn/english/index.htm)，计算机科学硕士。导师：[孙越恒](https://yhstju.github.io/Yueheng_Sun/)、[张梅山](https://zhangmeishan.github.io/)。
 + 2017.09 — 2021.06，[中南大学](https://en.csu.edu.cn/)，智能科学与技术学士。
 
 研究与实习经历
 ======
 + 2025.11 — 至今，[阿里巴巴控股·爱橙科技](https://ali-home.alibaba.com/)企业智能事业部，研究实习生。
 + 2024.06 — 2024.09，浙江大学 [CAD&CG 国家重点实验室](http://www.cad.zju.edu.cn/zhongwen.html)，访问学生。
-+ 2023.10 — 2025.02，哈尔滨工业大学（深圳）计算与智能研究院，研究助理。导师：[张美山](https://zhangmeishan.github.io/)、[张民](https://zhangmin-nlp-ai.github.io/)。
++ 2023.10 — 2025.02，哈尔滨工业大学（深圳）计算与智能研究院，研究助理。导师：[张梅山](https://zhangmeishan.github.io/)、[张民](https://zhangmin-nlp-ai.github.io/)。
 + 2023.04 — 2023.10，[阿里巴巴控股·爱橙科技](https://ali-home.alibaba.com/)企业智能事业部，研究实习生。
 
 开源项目
@@ -59,7 +59,7 @@ lang: zh-CN
 + 2026，深圳河套学院创新突破臻益奖学金（**<span style="color:darkred">全学院仅三名获奖者之一</span>**）。
 + 2026，ACMMM AVI Challenge（Track 1）**<span style="color:darkred">第二名</span>**。
 + 2026，CCF-SLAI 腾讯青云博士生论坛 **<span style="color:darkred">Best Research Honor</span>**。
-+ 2021，天津大学卓越学业奖学金。
++ 2021，天津大学特等奖学金。
 + 2021，湖南省优秀毕业生。
 + 2020，山河英才奖学金（32000 余人中前 30 名）。
-+ 2019，GEM 创新实践优秀学生奖（32000 余人中前 50 名）。
++ 2019，格林美创新实践奖学金（32000 余人中前 80 名）。
