@@ -39,7 +39,7 @@ lang: zh-CN
 开源项目
 ======
 1. **Scholar Citation Monitor** — 自动追踪 Google Scholar 引用量的 Chrome 扩展。无需打开标签页，即可在后台监控多位研究者的引用量，支持多域名，设计轻量，帮助研究者减少反复查看指标的干扰。[[GitHub]](https://github.com/DreamH1gh/Scholar-Citation-Monitor) [[Chrome 应用商店]](https://chromewebstore.google.com/detail/scholar-citation-monitor/hcmmccenfdomniepffcngceogeaajigc)
-   [![GitHub Stars](https://badgen.net/github/stars/DreamH1gh/Scholar-Citation-Monitor)](https://github.com/DreamH1gh/Scholar-Citation-Monitor) [![Chrome Users](https://img.shields.io/chrome-web-store/users/hcmmccenfdomniepffcngceogeaajigc?label=Chrome%20Users)](https://chromewebstore.google.com/detail/scholar-citation-monitor/hcmmccenfdomniepffcngceogeaajigc)
+   [![GitHub Stars](https://badgen.net/github/stars/DreamH1gh/Scholar-Citation-Monitor)](https://github.com/DreamH1gh/Scholar-Citation-Monitor) [![Chrome Users](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fscholar-citation-monitor%2Fhcmmccenfdomniepffcngceogeaajigc%3Fhl%3Den&search=(%5B0-9%5D%5B0-9%2C.KMkm%2B%5D*)%3C%2Fspan%3E%3Cspan%5B%5E%3E%5D*%3Eusers%3C%2Fspan%3E&replace=%241&label=Chrome%20Users&logo=googlechrome&logoColor=white&color=2e7d32&cacheSeconds=86400)](https://chromewebstore.google.com/detail/scholar-citation-monitor/hcmmccenfdomniepffcngceogeaajigc)
 
 代表性论文
 ======
@@ -56,7 +56,7 @@ lang: zh-CN
 
 荣誉与奖励
 ======
-+ 2026，深圳河套学院创新突破臻益奖学金（**<span style="color:darkred">全学院仅三名获奖者之一</span>**）。
++ 2026，<span title="由腾讯集团捐赠支持，在教育部科学技术与信息化司指导下，由中国教育发展基金会设立并管理，奖励博士研究生的科研创新成果。" style="cursor:help">深圳河套学院创新突破臻益奖学金</span>（**<span style="color:darkred">全学院仅三名获奖者之一</span>**）。
 + 2026，ACMMM AVI Challenge（Track 1）**<span style="color:darkred">第二名</span>**。
 + 2026，CCF-SLAI 腾讯青云博士生论坛 **<span style="color:darkred">Best Research Honor</span>**。
 + 2021，天津大学特等奖学金。

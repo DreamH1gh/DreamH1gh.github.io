@@ -43,7 +43,7 @@ Experience
 Open Source Projects
 ======
 1. **Scholar Citation Monitor** ![alt text](icon16.png) - A Chrome extension for automated Google Scholar citation tracking. Monitor multiple researchers' citation counts in the background without opening tabs, featuring real-time updates, multi-domain support, and lightweight design. Helps researchers focus on actual work rather than compulsive metrics checking. [[Github]](https://github.com/DreamH1gh/Scholar-Citation-Monitor) [[Chrome Web Store]](https://chromewebstore.google.com/detail/scholar-citation-monitor/hcmmccenfdomniepffcngceogeaajigc)
-   [![GitHub Stars](https://badgen.net/github/stars/DreamH1gh/Scholar-Citation-Monitor)](https://github.com/DreamH1gh/Scholar-Citation-Monitor) [![Chrome Users](https://img.shields.io/chrome-web-store/users/hcmmccenfdomniepffcngceogeaajigc?label=Chrome%20Users&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/scholar-citation-monitor/hcmmccenfdomniepffcngceogeaajigc)
+   [![GitHub Stars](https://badgen.net/github/stars/DreamH1gh/Scholar-Citation-Monitor)](https://github.com/DreamH1gh/Scholar-Citation-Monitor) [![Chrome Users](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fscholar-citation-monitor%2Fhcmmccenfdomniepffcngceogeaajigc%3Fhl%3Den&search=(%5B0-9%5D%5B0-9%2C.KMkm%2B%5D*)%3C%2Fspan%3E%3Cspan%5B%5E%3E%5D*%3Eusers%3C%2Fspan%3E&replace=%241&label=Chrome%20Users&logo=googlechrome&logoColor=white&color=2e7d32&cacheSeconds=86400)](https://chromewebstore.google.com/detail/scholar-citation-monitor/hcmmccenfdomniepffcngceogeaajigc)
 
 Selected Publications
 ======
@@ -51,13 +51,19 @@ Selected Publications
 
 **Preprints**
 
-1. [From Pre-trained Models to Large Language Models: A Comprehensive Survey of AI-Driven Psychological Computing](https://arxiv.org/abs/2604.03259).
+1. [Reading What Images Imply: Visual Opinion Mining in Vision-Language Models](https://arxiv.org/abs/2611.38012).
+<br/>
+**Huiyao Chen**, Bonian Jia, Yi Yang, Yumeng Fu, Meishan Zhang, Baotian Hu, Min Zhang
+<br/>
+arXiv preprint, 2026. [[code & dataset]](https://github.com/jbnhandsome/visual-opinion-mining)[[cite]](https://scholar.googleusercontent.com/scholar.bib?q=info:eBahVuhCYc4J:scholar.google.com/&output=citation&scisdr=Cjxm5deSELL34GlbHyo:ADi0EEUAAAAAadddByoTtSRM_TImgXHWUz7tJU4&scisig=ADi0EEUAAAAAadddBztlS5uSvM1pL0cLywIS5X0&scisf=4&ct=citation&cd=-1&hl=zh-CN)
+
+2. [From Pre-trained Models to Large Language Models: A Comprehensive Survey of AI-Driven Psychological Computing](https://arxiv.org/abs/2604.03259).
 <br/>
 **Huiyao Chen**, Ruimeng Liu, Yan Luo, Jiawen Zhang, Meishan Zhang, Baotian Hu, Min Zhang.
 <br/>
 arXiv preprint, 2026. [[Awesome-AI4Psychological-Papers]](https://github.com/DreamH1gh/Awesome-AI4Psychological-Papers)[[cite]](https://scholar.googleusercontent.com/scholar.bib?q=info:eBahVuhCYc4J:scholar.google.com/&output=citation&scisdr=Cjxm5deSELL34GlbHyo:ADi0EEUAAAAAadddByoTtSRM_TImgXHWUz7tJU4&scisig=ADi0EEUAAAAAadddBztlS5uSvM1pL0cLywIS5X0&scisf=4&ct=citation&cd=-1&hl=zh-CN)
 
-2. [Ontology Memory-Augmented ASR Correction for Long Text-Speech Interleaved Conversations](https://arxiv.org/abs/2606.13464)
+3. [Ontology Memory-Augmented ASR Correction for Long Text-Speech Interleaved Conversations](https://arxiv.org/abs/2606.13464)
 <br/>
 Xinxin Li\*, **Huiyao Chen**\*, Meishan Zhang, Yunxin Li, Zulong Chen, Zhibo Ren, Xiaoqing Dong Baotian Hu, Min Zhang
 <br/>
@@ -71,39 +77,39 @@ arXiv preprint, 2026. [[code]](https://github.com/fangfang123gh/ontology-asr-cor
 <br/>
 In the 33rd SIGKDD Conference on Knowledge Discovery and Data Mining (**KDD**), 2027.
 
-1. SAGE: Soft-gated Aggregation of Graded Experts for Cognitive Level Prediction in Video Interviews.
+2. SAGE: Soft-gated Aggregation of Graded Experts for Cognitive Level Prediction in Video Interviews.
 <br/>
 Yan Luo, **Huiyao Chen**, Ramen Liu, Yumeng Fu, Kamal Elgallouch, Sanjida Ferdous, Meishan Zhang, Baotian Hu, Min Zhang.
 <br/>
 In the 15th CCF International Conference on Natural Language Processing and Chinese Computing (**NLPCC**), 2026. **<font color=dark red>Oral</font>**
 
 
-2. <a id="paper-acl2026"></a>[Beyond Chunking: Discourse-Aware Hierarchical Retrieval for Long Document Question Answering](https://aclanthology.org/2026.acl-long.829.pdf).
+3. <a id="paper-acl2026"></a>[Beyond Chunking: Discourse-Aware Hierarchical Retrieval for Long Document Question Answering](https://aclanthology.org/2026.acl-long.829.pdf).
 <br/>
 **Huiyao Chen**, Yi Yang, Yinghui Li, Meishan Zhang, Baotian Hu, Min Zhang.
 <br/>
 In Proceedings of the 64st Annual Meeting of the Association for Computational Linguistics (**ACL**), 2026. **<font color=dark red>Oral</font>** [[code]](https://github.com/DreamH1gh/DISRetrieval)[[cite]](https://aclanthology.org/2026.acl-long.829/)
 
-3. [Rationale-Augmented Fine-Grained Opinion Mining with Large Language Models](https://ieeexplore.ieee.org/document/11463491).
+4. [Rationale-Augmented Fine-Grained Opinion Mining with Large Language Models](https://ieeexplore.ieee.org/document/11463491).
 <br/>
 Qiujing Xu, Bobo Li, Meishan Zhang, **Huiyao Chen**, Fei Li and Donghong Ji.
 <br/>
 In Proceedings of the IEEE International Conference on Acoustics, Speech, and Signal Processing (**ICASSP**), 2026.[[cite]](https://ieeexplore.ieee.org/document/11463491)
 
 
-4. [LLMs Can Also Do Well! Breaking Barriers in Semantic Role Labeling via Large Language Models](https://aclanthology.org/2025.findings-acl.1189.pdf).
+5. [LLMs Can Also Do Well! Breaking Barriers in Semantic Role Labeling via Large Language Models](https://aclanthology.org/2025.findings-acl.1189.pdf).
 <br/>
 Xinxin Li\*, **Huiyao Chen**\*, Chengjun Liu, Jing Li, Meishan Zhang, Jun Yu, Min Zhang.
 <br/>
 In Findings of the Association for Computational Linguistics (**ACL**), 2025. [[code]](https://github.com/fangfang123gh/LLM-SRL)[[cite]](https://aclanthology.org/2025.findings-acl.1189/)
 
-5. [Semantic Role Labeling from Chinese Speech via End-to-End Learning](https://aclanthology.org/2024.findings-acl.527.pdf).
+6. [Semantic Role Labeling from Chinese Speech via End-to-End Learning](https://aclanthology.org/2024.findings-acl.527.pdf).
 <br/>
 **Huiyao Chen**\*, Xinxin Li\*, Meishan Zhang, Min Zhang. 
 <br/>
 In Findings of the Association for Computational Linguistics (**ACL**), 2024. [[code]](https://github.com/DreamH1gh/SpeechSRL) [[cite]](https://aclanthology.org/2024.findings-acl.527/)
 
-6. [LLM-Driven Multimodal Opinion Expression Identification](https://www.isca-archive.org/interspeech_2024/jia24_interspeech.pdf).
+7. [LLM-Driven Multimodal Opinion Expression Identification](https://www.isca-archive.org/interspeech_2024/jia24_interspeech.pdf).
 <br/>
 Bonian Jia\*, **Huiyao Chen**\*, Yueheng Sun, Meishan Zhang, Min Zhang. 
 <br/>
@@ -143,7 +149,7 @@ In IEEE/ACM Transactions on Audio, Speech, and Language Processing (**TASLP**), 
 Service
 ======
 **Program Committee / Reviewer**
-+ ICASSP2027, ICLR2027, CIKM 2026, ~~NeurIPS2026~~, NLPCC2025/2026, ICME2025/2026, EACL 2024/2026, ACL 2023/2025, EMNLP 2023 (external)
++ WWW2027, ICASSP2027, ICLR2027, CIKM 2026, ~~NeurIPS2026~~, NLPCC2025/2026, ICME2025/2026/2027, EACL 2024/2026, ACL 2023/2025, EMNLP 2023 (external)
 + ACM Computing Surveys (CSUR), TASLP, TALLIP, Neurocomputing, ESWA, EAAI, Scientific Reports
 + ACL ARR
 
